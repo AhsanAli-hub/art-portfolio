@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The Quiet Observer",
+    "category": "Illustration",
+    "tools": "XP-Pen drawing tablet, Clip Studio Paint, custom textured brushes",
+    "process": "Started with loose thumbnail sketches to find a calm, balanced silhouette. I refined the character with expressive shapes, then built up the warm light and paper-like texture in Clip Studio Paint. The small details were added last to keep the focus on the character's gaze.",
+    "image": "assets/quiet-observer.svg",
+    "alt": "A thoughtful character with a golden halo, framed by dark teal leaves and a warm ochre background."
+  },
+  {
+    "title": "A Pause in the City",
+    "category": "Sketching",
+    "tools": "Mechanical pencil, sketchbook, XP-Pen drawing tablet, Clip Studio Paint",
+    "process": "A quick observational sketch turned into a study of quiet city moments. I blocked in the buildings with broad, confident shapes before adding fine window lines and the solitary figure. The limited palette keeps this study feeling like a page from a well-loved sketchbook.",
+    "image": "assets/city-pause.svg",
+    "alt": "A small figure pauses beneath tall terracotta and slate-blue buildings at dusk."
+  },
+  {
+    "title": "Little Sunbeam",
+    "category": "Cartooning",
+    "tools": "XP-Pen drawing tablet, Clip Studio Paint, pencil and ink brushes",
+    "process": "I began with a few round, bouncy character silhouettes, then chose the simplest one for a friendly, readable expression. After pencilling the pose, I inked with a slightly wobbly brush and layered soft, sunny colors underneath. The uneven linework gives the final character a handmade feel.",
+    "image": "assets/little-sunbeam.svg",
+    "alt": "A cheerful, round yellow character waves against a coral-pink sunburst."
+  }
+]
